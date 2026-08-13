@@ -434,5 +434,3 @@ When Person 2 saves a sale, their service just adds one line: `io.emit('new_sale
    ```
 4. Make small, frequent Git commits — push several times a day so AI tools (opencode/harness) also work on the latest code
 5. Do a 10-minute sync call every 4-5 hours — share where you're stuck so blockers get resolved quickly
-
-This keeps the AI within the correct scope and prevents it from generating conflicting code.
