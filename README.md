@@ -1,6 +1,6 @@
 # Franchise Management System (FMS) — Complete Project Guide
 
-**Stack:** React (Vite) + Node.js/Express + PostgreSQL + Prisma ORM + JWT Auth
+**Stack**: Next.js + TypeScript + Tailwind CSS + FastAPI + PostgreSQL + SQLAlchemy + JWT Auth + WebSockets
 **Team:** 3 Developers + 3 AI Coding Assistants
 **Timeline:** 3 Days
 **Total Features:** 26
