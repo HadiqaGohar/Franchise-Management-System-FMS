@@ -34,7 +34,7 @@
 18. Export reports (PDF/Excel)
 19. Payment due reminders (notification)
 
-### 👤 Person 3 + AI — Dashboard, Frontend & Wow Features
+### 👤 Person 3 + AI — Dashboard, Frontend
 
 20. HQ overview dashboard
 21. Settings (brand, tax %, currency)
